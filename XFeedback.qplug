@@ -15,7 +15,7 @@
 --       notches here.
 -- Lua never touches audio; it reads the RTAs, sets PEQ controls and draws the EzSVG graph.
 
-BuildVersion = "0.1.1.0"
+BuildVersion = "1.0.0.0"
 
 PluginInfo = {
   Name = "Vivo~X Feedback v" .. BuildVersion,
